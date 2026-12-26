@@ -254,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0191-number-of-1-bits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Database
 |  |
 | ------- |
