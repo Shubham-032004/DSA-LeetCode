@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0523-continuous-subarray-sum) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -137,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
@@ -246,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -255,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/0268-missing-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Shubham-032004/DSA-LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Database
